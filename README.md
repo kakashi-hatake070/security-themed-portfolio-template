@@ -15,7 +15,7 @@ This repository contains code and resources for **kunalport**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/kunalport.git
+   git clone https://github.com/kakashi-hatake070/security-themed-portfolio-template.git
    ```
 2. Open the folder and follow project-specific files/instructions.
 
